@@ -95,6 +95,7 @@ Official info: [Citizens Information – PPS Number](https://www.citizensinforma
 ## 10. Phone, internet and utilities
 
 - [ ] Mobile: Vodafone, Three, Eir, plus lower-cost options like GoMo, 48 and Tesco Mobile.
+- [ ] Need a phone? Compare a phone bundle with a [SIM-only plan (ComReg)](https://www.comreg.ie/advice-information/mobile/switch-mobile-provider/) plus the same [handset (PriceInfo Ireland)](https://priceinfo.ie/smartphones). Match storage and condition. Add up all payments over the same period, including upfront costs. Check offer dates and confirm prices with the seller.
 - [ ] Broadband: check availability by Eircode on provider sites or [National Broadband Ireland](https://nbi.ie/).
 - [ ] Electricity and gas: compare suppliers on [bonkers.ie](https://www.bonkers.ie/) or [switcher.ie](https://switcher.ie/).
 - [ ] TV licence is required if you have a TV: [tvlicence.ie](https://www.tvlicence.ie/)
